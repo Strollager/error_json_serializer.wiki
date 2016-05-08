@@ -1,5 +1,7 @@
 At the moment the following methods are available:
 
+`validate_errors_serialize(errors)` - HTTP Responce: Conflict
+
 `respond_200(message = nil)` - HTTP Responce: Ok
 
 `respond_400(message = nil)` - HTTP Responce: Bad request
